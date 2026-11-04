@@ -1,0 +1,29 @@
+{
+  "amenities": {
+    "correct": 40,
+    "total": 50,
+    "accuracy": 0.8
+  },
+  "condition": {
+    "correct": 34,
+    "total": 50,
+    "accuracy": 0.68
+  },
+  "financing": {
+    "correct": 48,
+    "total": 50,
+    "accuracy": 0.96
+  },
+  "location": {
+    "correct": 33,
+    "total": 50,
+    "accuracy": 0.66
+  },
+  "overall": {
+    "correct": 155,
+    "total": 200,
+    "accuracy": 0.775,
+    "target": 0.75,
+    "meets_target": true
+  }
+}

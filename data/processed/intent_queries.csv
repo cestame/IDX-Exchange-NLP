@@ -1,0 +1,211 @@
+query_id,query,intent
+1,show me homes in San Diego,browsing
+2,find condos in Irvine,browsing
+3,show me houses with swimming pools,browsing
+4,find homes with mountain views,browsing
+5,show me townhouses near the beach,browsing
+6,find properties with large backyards,browsing
+7,show me homes in gated communities,browsing
+8,find houses with home offices,browsing
+9,show me homes with open floor plans,browsing
+10,find condos with community fitness centers,browsing
+11,show me single-story homes,browsing
+12,find homes with outdoor kitchens,browsing
+13,show me properties near shopping,browsing
+14,find houses with hardwood floors,browsing
+15,show me homes with three-car garages,browsing
+16,find properties with ocean views,browsing
+17,show me homes with updated kitchens,browsing
+18,which Irvine neighborhoods have the lowest HOA fees,researching
+19,compare condos and townhouses in San Diego,researching
+20,which areas have highly rated schools,researching
+21,what neighborhoods are closest to public transportation,researching
+22,compare homes with solar panels and homes without solar,researching
+23,which communities have pools and tennis courts,researching
+24,what areas have the shortest commute to downtown,researching
+25,compare property prices in Irvine and San Diego,researching
+26,which neighborhoods have the most walking trails,researching
+27,what should I know about buying a condominium,researching
+28,which areas have lower property taxes,researching
+29,compare single-story and two-story homes,researching
+30,which communities are best for access to hiking trails,researching
+31,what is the average price of a three-bedroom home,researching
+32,which neighborhoods have newer construction,researching
+33,compare homes with septic systems and public sewer,researching
+34,which areas offer homes with larger lots,researching
+35,find a three-bedroom home under 800000 in Irvine,high_intent_inquiry
+36,show me move-in ready homes available this weekend,high_intent_inquiry
+37,find a two-bedroom condo under 600000 near downtown,high_intent_inquiry
+38,show me open houses in San Diego this Saturday,high_intent_inquiry
+39,find a single-story home with a two-car garage under 900000,high_intent_inquiry
+40,show me townhouses with low HOA fees available now,high_intent_inquiry
+41,find a four-bedroom home with a private pool in Irvine,high_intent_inquiry
+42,show me newly listed condos near public transit,high_intent_inquiry
+43,find a move-in ready home with solar panels under 1000000,high_intent_inquiry
+44,show me homes with open houses tomorrow,high_intent_inquiry
+45,find a three-bedroom townhouse with no HOA,high_intent_inquiry
+46,show me homes under 750000 with updated kitchens,high_intent_inquiry
+47,find a condo with two bathrooms and assigned parking,high_intent_inquiry
+48,show me waterfront homes available for viewing this week,high_intent_inquiry
+49,find a home with a guest suite and fenced yard under 950000,high_intent_inquiry
+50,show me new construction homes ready for immediate move-in,high_intent_inquiry
+51,browse homes with fireplaces,browsing
+52,show me modern condos,browsing
+53,find ranch-style houses,browsing
+54,what homes are available in Pasadena,browsing
+55,show properties with rooftop terraces,browsing
+56,browse cabins near a lake,browsing
+57,find homes with guest bedrooms,browsing
+58,show me duplexes in Los Angeles,browsing
+59,browse houses with vaulted ceilings,browsing
+60,find apartments with balconies,browsing
+61,show me homes on quiet streets,browsing
+62,browse properties with mature trees,browsing
+63,find homes with breakfast bars,browsing
+64,show houses with walk-in closets,browsing
+65,browse homes with covered patios,browsing
+66,find properties with detached garages,browsing
+67,show me homes with natural light,browsing
+68,browse houses near parks,browsing
+69,find condos with elevators,browsing
+70,show properties with granite countertops,browsing
+71,browse homes with bonus rooms,browsing
+72,find townhomes with attached garages,browsing
+73,show houses with high ceilings,browsing
+74,browse properties in Anaheim,browsing
+75,find homes with fenced yards,browsing
+76,show me coastal-style houses,browsing
+77,browse condos with shared pools,browsing
+78,find homes with kitchen islands,browsing
+79,show properties with laundry rooms,browsing
+80,browse homes near hiking trails,browsing
+81,find houses with formal dining rooms,browsing
+82,show me homes with spa bathrooms,browsing
+83,browse properties with corner lots,browsing
+84,find condos near restaurants,browsing
+85,show houses with guest suites,browsing
+86,browse homes with solar panels,browsing
+87,find properties with RV parking,browsing
+88,show me homes with fireplaces and patios,browsing
+89,browse townhouses in Long Beach,browsing
+90,find homes with city views,browsing
+91,show condos with secure parking,browsing
+92,browse houses with remodeled bathrooms,browsing
+93,find homes near golf courses,browsing
+94,show me properties with basements,browsing
+95,browse homes with dual vanities,browsing
+96,find houses with large kitchens,browsing
+97,show condos with in-unit laundry,browsing
+98,browse homes with tile flooring,browsing
+99,find properties in cul-de-sacs,browsing
+100,show me houses with front porches,browsing
+101,browse homes with accessory dwelling units,browsing
+102,find condos with clubhouse access,browsing
+103,show properties with panoramic views,browsing
+104,how do HOA fees affect monthly housing costs,researching
+105,compare the cost of condos and detached homes,researching
+106,which neighborhoods are growing the fastest,researching
+107,what is the typical down payment for a condo,researching
+108,compare school districts in Irvine and Anaheim,researching
+109,which areas have the lowest average home prices,researching
+110,what are the benefits of buying new construction,researching
+111,compare fixed-rate and adjustable-rate mortgages,researching
+112,which neighborhoods have the best transit access,researching
+113,what does a home inspection usually cover,researching
+114,compare average rents and mortgage payments,researching
+115,which cities have the highest inventory of homes,researching
+116,what are common costs of owning a townhouse,researching
+117,compare gated and non-gated communities,researching
+118,which areas are most walkable,researching
+119,what is the difference between a condo and a co-op,researching
+120,compare property tax rates across Orange County,researching
+121,which neighborhoods have appreciated the most,researching
+122,what should buyers know about flood zones,researching
+123,compare older homes with newly built homes,researching
+124,which communities have the lowest special assessments,researching
+125,what is the average HOA fee in San Diego,researching
+126,compare commute times from Pasadena and Glendale,researching
+127,which areas have the largest average lot sizes,researching
+128,what are the advantages of solar panels on a home,researching
+129,compare homes near downtown with suburban homes,researching
+130,which neighborhoods have the most new listings,researching
+131,what should I research before buying near a wildfire zone,researching
+132,compare the resale value of condos and townhomes,researching
+133,which cities have lower closing costs,researching
+134,what is the average price per square foot in Irvine,researching
+135,compare public and private school options by neighborhood,researching
+136,which areas are known for historic homes,researching
+137,what does seller financing mean,researching
+138,compare homes with pools to homes without pools,researching
+139,which neighborhoods have the lowest crime rates,researching
+140,what are the maintenance costs of a swimming pool,researching
+141,compare one-story and multi-story home values,researching
+142,which cities have the shortest average time on market,researching
+143,what should I know about buying an older house,researching
+144,compare monthly costs at different price points,researching
+145,which communities offer the most amenities,researching
+146,what is the difference between assessed value and market value,researching
+147,compare coastal and inland home prices,researching
+148,which neighborhoods have the most parks nearby,researching
+149,what factors affect a home's appraisal,researching
+150,compare renovation costs for kitchens and bathrooms,researching
+151,which areas have the most energy-efficient homes,researching
+152,what is the average size of a three-bedroom house,researching
+153,compare mortgage rates from different loan types,researching
+154,which neighborhoods are closest to major employers,researching
+155,what should I know about purchasing an ADU property,researching
+156,compare homeowner insurance costs by location,researching
+157,schedule a tour of a three-bedroom home in Irvine,high_intent_inquiry
+158,find homes under 700000 available to view today,high_intent_inquiry
+159,contact the agent for this condo,high_intent_inquiry
+160,book an open house appointment for Saturday,high_intent_inquiry
+161,show me two-bedroom homes I can tour this week,high_intent_inquiry
+162,find a house in Anaheim with at least two bathrooms under 850000,high_intent_inquiry
+163,I want to make an offer on this property,high_intent_inquiry
+164,send me newly listed homes in San Diego immediately,high_intent_inquiry
+165,find move-in ready condos under 650000,high_intent_inquiry
+166,schedule a private showing tomorrow afternoon,high_intent_inquiry
+167,show four-bedroom homes with pools under 1200000,high_intent_inquiry
+168,find homes accepting offers this weekend,high_intent_inquiry
+169,connect me with the listing agent,high_intent_inquiry
+170,show houses in Irvine priced between 700000 and 900000,high_intent_inquiry
+171,find a condo with parking available now,high_intent_inquiry
+172,I need a three-bedroom home before next month,high_intent_inquiry
+173,show open houses near downtown today,high_intent_inquiry
+174,find properties with seller financing under 800000,high_intent_inquiry
+175,book a viewing for the waterfront listing,high_intent_inquiry
+176,show homes with no HOA under 950000,high_intent_inquiry
+177,find a two-bathroom condo ready for immediate move-in,high_intent_inquiry
+178,contact me about the house on Main Street,high_intent_inquiry
+179,show listings added in the last twenty-four hours,high_intent_inquiry
+180,find a single-family home under 1000000 in Pasadena,high_intent_inquiry
+181,schedule a tour for Friday morning,high_intent_inquiry
+182,show me homes with price reductions this week,high_intent_inquiry
+183,find a townhouse with three bedrooms and a garage under 750000,high_intent_inquiry
+184,I am ready to apply for this condo,high_intent_inquiry
+185,show homes offering buyer credits right now,high_intent_inquiry
+186,find a home near USC available before August,high_intent_inquiry
+187,request more information about this listing,high_intent_inquiry
+188,show two-bedroom condos with low HOA fees under 600000,high_intent_inquiry
+189,find a house with an ADU under 1100000,high_intent_inquiry
+190,arrange a showing for the property tomorrow,high_intent_inquiry
+191,show homes in Long Beach with at least 1500 square feet under 900000,high_intent_inquiry
+192,find listings where offers are due this week,high_intent_inquiry
+193,I would like to speak with an agent today,high_intent_inquiry
+194,show a three-bedroom house with solar panels under 850000,high_intent_inquiry
+195,find pet-friendly condos available for immediate purchase,high_intent_inquiry
+196,schedule tours for my top three listings,high_intent_inquiry
+197,show homes under 700000 with a two-car garage,high_intent_inquiry
+198,find a four-bedroom home near good schools under 1250000,high_intent_inquiry
+199,send the disclosure documents for this property,high_intent_inquiry
+200,show me open houses happening this Sunday,high_intent_inquiry
+201,find a remodeled condo in Irvine under 725000,high_intent_inquiry
+202,I want to submit an inquiry about this home,high_intent_inquiry
+203,show homes with assumable mortgages available now,high_intent_inquiry
+204,find a property with a fenced yard under 800000,high_intent_inquiry
+205,book a same-day tour for this listing,high_intent_inquiry
+206,show homes within my 900000 budget in Anaheim,high_intent_inquiry
+207,find a duplex for sale under 1000000,high_intent_inquiry
+208,contact the seller about financing options,high_intent_inquiry
+209,show three-bedroom listings with offers accepted this week,high_intent_inquiry
+210,find a home with ocean views under 1500000 and schedule a tour,high_intent_inquiry

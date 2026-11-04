@@ -1,0 +1,63 @@
+{
+  "dataset_rows": 210,
+  "training_rows": 168,
+  "testing_rows": 42,
+  "accuracy": 0.9523809523809523,
+  "target": 0.8,
+  "meets_target": true,
+  "labels": [
+    "browsing",
+    "researching",
+    "high_intent_inquiry"
+  ],
+  "confusion_matrix": [
+    [
+      13,
+      1,
+      0
+    ],
+    [
+      0,
+      14,
+      0
+    ],
+    [
+      1,
+      0,
+      13
+    ]
+  ],
+  "classification_report": {
+    "browsing": {
+      "precision": 0.9285714285714286,
+      "recall": 0.9285714285714286,
+      "f1-score": 0.9285714285714286,
+      "support": 14.0
+    },
+    "researching": {
+      "precision": 0.9333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.9655172413793104,
+      "support": 14.0
+    },
+    "high_intent_inquiry": {
+      "precision": 1.0,
+      "recall": 0.9285714285714286,
+      "f1-score": 0.9629629629629629,
+      "support": 14.0
+    },
+    "accuracy": 0.9523809523809523,
+    "macro avg": {
+      "precision": 0.953968253968254,
+      "recall": 0.9523809523809524,
+      "f1-score": 0.9523505443045672,
+      "support": 42.0
+    },
+    "weighted avg": {
+      "precision": 0.9539682539682539,
+      "recall": 0.9523809523809523,
+      "f1-score": 0.9523505443045673,
+      "support": 42.0
+    }
+  }
+}

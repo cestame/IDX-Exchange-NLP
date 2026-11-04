@@ -1,0 +1,23 @@
+{
+  "bedrooms": {
+    "correct": 1000,
+    "total": 1000,
+    "accuracy": 1.0
+  },
+  "bathrooms": {
+    "correct": 1000,
+    "total": 1000,
+    "accuracy": 1.0
+  },
+  "price": {
+    "correct": 1000,
+    "total": 1000,
+    "accuracy": 1.0
+  },
+  "overall": {
+    "correct": 3000,
+    "total": 3000,
+    "accuracy": 1.0,
+    "meets_90_percent_target": true
+  }
+}
