@@ -1,0 +1,22 @@
+{
+  "evaluated_summaries": 20,
+  "rouge_l_precision": 0.4226198296812658,
+  "rouge_l_recall": 0.44940317361977583,
+  "rouge_l_f1": 0.4195543800620059,
+  "target": 0.4,
+  "meets_target": true,
+  "human_evaluation": {
+    "accuracy_rating": {
+      "completed": 0,
+      "average": null
+    },
+    "coverage_rating": {
+      "completed": 0,
+      "average": null
+    },
+    "readability_rating": {
+      "completed": 0,
+      "average": null
+    }
+  }
+}

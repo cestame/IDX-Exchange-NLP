@@ -104,6 +104,7 @@ class ListingSummarizer:
             candidates.append(
                 (score, position, term)
             )
+
             seen.add(term)
 
         condition_terms = (
@@ -124,10 +125,14 @@ class ListingSummarizer:
             candidates.append(
                 (3, position, term)
             )
+
             seen.add(term)
 
         candidates.sort(
-            key=lambda item: (-item[0], item[1])
+            key=lambda item: (
+                -item[0],
+                item[1],
+            )
         )
 
         return [
@@ -181,7 +186,8 @@ class ListingSummarizer:
 
         sentences = nltk.sent_tokenize(remarks)
 
-        # Ignore short promotional fragments when longer sentences exist.
+        # Remove short promotional fragments when longer
+        # sentences are available.
         informative_sentences = [
             sentence
             for sentence in sentences
@@ -200,7 +206,7 @@ class ListingSummarizer:
             sentence_lower = sentence.lower()
             score = 0
 
-            # Opening sentences commonly introduce the property.
+            # Opening sentences often introduce the property.
             if index == 0:
                 score += 2
 
@@ -247,17 +253,25 @@ class ListingSummarizer:
                     score += 2
 
             scored_sentences.append(
-                (score, index, sentence)
+                (
+                    score,
+                    index,
+                    sentence,
+                )
             )
 
-        # Select the highest-scoring sentences.
         selected = sorted(
             scored_sentences,
-            key=lambda item: (-item[0], item[1]),
+            key=lambda item: (
+                -item[0],
+                item[1],
+            ),
         )[:num_sentences]
 
-        # Return selected sentences in their original order.
-        selected.sort(key=lambda item: item[1])
+        # Restore selected sentences to their original order.
+        selected.sort(
+            key=lambda item: item[1]
+        )
 
         return " ".join(
             sentence
@@ -286,10 +300,10 @@ class ListingSummarizer:
                 formatted_baths = None
 
         if self._is_missing(city):
-            opening = "This listing"
+            opening = "This home"
         else:
             opening = (
-                f"This {str(city).strip()} listing"
+                f"This {str(city).strip()} home"
             )
 
         room_details = []
@@ -322,19 +336,20 @@ class ListingSummarizer:
                 f"{room_details[0]} and "
                 f"{room_details[1]}"
             )
+
         elif len(room_details) == 1:
             sentence = (
                 f"{opening} offers "
                 f"{room_details[0]}"
             )
+
         else:
             sentence = opening
 
         if formatted_price is not None:
             if room_details:
                 sentence += (
-                    f" and is priced at "
-                    f"{formatted_price}"
+                    f" for {formatted_price}"
                 )
             else:
                 sentence += (
@@ -391,7 +406,10 @@ class ListingSummarizer:
         if not isinstance(remarks, str):
             remarks = ""
 
-        entities = signals.get("entities", {})
+        entities = signals.get(
+            "entities",
+            {},
+        )
 
         if not isinstance(entities, dict):
             entities = {}
@@ -429,9 +447,11 @@ class ListingSummarizer:
             price=price,
         )
 
-        feature_sentence = self._build_feature_sentence(
-            features=features,
-            location_terms=location_terms,
+        feature_sentence = (
+            self._build_feature_sentence(
+                features=features,
+                location_terms=location_terms,
+            )
         )
 
         selected_sentence = self.extractive_summary(
@@ -442,12 +462,20 @@ class ListingSummarizer:
             num_sentences=1,
         )
 
-        summary_sentences = [facts_sentence]
+        summary_sentences = [
+            facts_sentence
+        ]
 
         if feature_sentence:
-            summary_sentences.append(feature_sentence)
+            summary_sentences.append(
+                feature_sentence
+            )
 
         if selected_sentence:
-            summary_sentences.append(selected_sentence)
+            summary_sentences.append(
+                selected_sentence
+            )
 
-        return " ".join(summary_sentences[:3])
+        return " ".join(
+            summary_sentences[:3]
+        )

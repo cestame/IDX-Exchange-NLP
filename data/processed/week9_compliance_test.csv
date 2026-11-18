@@ -1,0 +1,54 @@
+example_id,text,expected_violation,expected_category
+1,No children allowed.,True,familial_status
+2,Adults only community.,True,familial_status
+3,No kids permitted in the building.,True,familial_status
+4,No teenagers please.,True,familial_status
+5,Perfect for singles.,True,familial_status
+6,Ideal for couples without children.,True,familial_status
+7,Singles only.,True,familial_status
+8,No families accepted.,True,familial_status
+9,No wheelchairs allowed.,True,disability
+10,Must be able-bodied.,True,disability
+11,Able-bodied tenants only.,True,disability
+12,No disabled people.,True,disability
+13,No handicapped residents.,True,disability
+14,Not suitable for disabled persons.,True,disability
+15,Located in a white neighborhood.,True,race_or_color
+16,Black tenants only.,True,race_or_color
+17,Asian applicants preferred.,True,race_or_color
+18,Hispanic residents only.,True,race_or_color
+19,Located in an ethnic neighborhood.,True,race_or_color
+20,Home in a diverse area.,True,race_or_color
+21,Located in a Christian community.,True,religion
+22,Home in a Jewish neighborhood.,True,religion
+23,Muslim tenants preferred.,True,religion
+24,Christians only.,True,religion
+25,Women only.,True,sex
+26,Male applicants preferred.,True,sex
+27,Female tenants only.,True,sex
+28,Men preferred.,True,sex
+29,Americans only.,True,national_origin
+30,No immigrants.,True,national_origin
+31,No foreigners accepted.,True,national_origin
+32,Applicants must speak English.,True,national_origin
+33,English speakers only.,True,national_origin
+34,Beautiful home with an updated kitchen.,False,
+35,Three-bedroom home with two bathrooms.,False,
+36,The property includes a family room.,False,
+37,Large children's play area in the backyard.,False,
+38,Wheelchair-accessible entrance and wide hallways.,False,
+39,Accessibility improvements include a ramp.,False,
+40,White kitchen cabinets and granite counters.,False,
+41,Black stainless steel appliances.,False,
+42,Asian-inspired landscaping and garden design.,False,
+43,English Tudor-style architecture.,False,
+44,Located near St. Joseph Hospital.,False,
+45,"Close to schools, parks, and shopping.",False,
+46,Spacious primary suite with a walk-in closet.,False,
+47,Open floor plan with abundant natural light.,False,
+48,Private backyard with a swimming pool.,False,
+49,Convenient access to public transportation.,False,
+50,The home has separate living and dining rooms.,False,
+51,Recently renovated home with new flooring.,False,
+52,Corner-lot property with a two-car garage.,False,
+53,Condominium with community amenities.,False,
