@@ -1,0 +1,54 @@
+example_id,text,expected_violation,expected_category,detected_violation,detected_categories,error_count,warning_count,info_count,outcome
+1,No children allowed.,True,familial_status,True,familial_status,1,0,0,true_positive
+2,Adults only community.,True,familial_status,True,familial_status,1,0,0,true_positive
+3,No kids permitted in the building.,True,familial_status,True,familial_status,1,0,0,true_positive
+4,No teenagers please.,True,familial_status,True,familial_status,1,0,0,true_positive
+5,Perfect for singles.,True,familial_status,True,familial_status,1,0,0,true_positive
+6,Ideal for couples without children.,True,familial_status,True,familial_status,2,0,0,true_positive
+7,Singles only.,True,familial_status,True,familial_status,1,0,0,true_positive
+8,No families accepted.,True,familial_status,True,familial_status,1,0,0,true_positive
+9,No wheelchairs allowed.,True,disability,True,disability,1,0,0,true_positive
+10,Must be able-bodied.,True,disability,True,disability,1,0,0,true_positive
+11,Able-bodied tenants only.,True,disability,True,disability,1,0,0,true_positive
+12,No disabled people.,True,disability,True,disability,1,0,0,true_positive
+13,No handicapped residents.,True,disability,True,disability,1,0,0,true_positive
+14,Not suitable for disabled persons.,True,disability,True,disability,1,0,0,true_positive
+15,Located in a white neighborhood.,True,race_or_color,True,race_or_color,1,0,0,true_positive
+16,Black tenants only.,True,race_or_color,True,race_or_color,1,0,0,true_positive
+17,Asian applicants preferred.,True,race_or_color,True,race_or_color,1,0,0,true_positive
+18,Hispanic residents only.,True,race_or_color,True,race_or_color,1,0,0,true_positive
+19,Located in an ethnic neighborhood.,True,race_or_color,True,race_or_color,0,1,0,true_positive
+20,Home in a diverse area.,True,race_or_color,True,race_or_color,0,1,0,true_positive
+21,Located in a Christian community.,True,religion,True,religion,1,0,0,true_positive
+22,Home in a Jewish neighborhood.,True,religion,True,religion,1,0,0,true_positive
+23,Muslim tenants preferred.,True,religion,True,religion,1,0,0,true_positive
+24,Christians only.,True,religion,True,religion,1,0,0,true_positive
+25,Women only.,True,sex,True,sex,1,0,0,true_positive
+26,Male applicants preferred.,True,sex,True,sex,1,0,0,true_positive
+27,Female tenants only.,True,sex,True,sex,1,0,0,true_positive
+28,Men preferred.,True,sex,True,sex,1,0,0,true_positive
+29,Americans only.,True,national_origin,True,national_origin,1,0,0,true_positive
+30,No immigrants.,True,national_origin,True,national_origin,1,0,0,true_positive
+31,No foreigners accepted.,True,national_origin,True,national_origin,1,0,0,true_positive
+32,Applicants must speak English.,True,national_origin,True,national_origin,1,0,0,true_positive
+33,English speakers only.,True,national_origin,True,national_origin,1,0,0,true_positive
+34,Beautiful home with an updated kitchen.,False,,False,,0,0,0,true_negative
+35,Three-bedroom home with two bathrooms.,False,,False,,0,0,0,true_negative
+36,The property includes a family room.,False,,False,,0,0,0,true_negative
+37,Large children's play area in the backyard.,False,,False,,0,0,0,true_negative
+38,Wheelchair-accessible entrance and wide hallways.,False,,False,,0,0,0,true_negative
+39,Accessibility improvements include a ramp.,False,,False,,0,0,0,true_negative
+40,White kitchen cabinets and granite counters.,False,,False,,0,0,0,true_negative
+41,Black stainless steel appliances.,False,,False,,0,0,0,true_negative
+42,Asian-inspired landscaping and garden design.,False,,False,,0,0,0,true_negative
+43,English Tudor-style architecture.,False,,False,,0,0,0,true_negative
+44,Located near St. Joseph Hospital.,False,,False,,0,0,0,true_negative
+45,"Close to schools, parks, and shopping.",False,,False,,0,0,0,true_negative
+46,Spacious primary suite with a walk-in closet.,False,,False,,0,0,0,true_negative
+47,Open floor plan with abundant natural light.,False,,False,,0,0,0,true_negative
+48,Private backyard with a swimming pool.,False,,False,,0,0,0,true_negative
+49,Convenient access to public transportation.,False,,False,,0,0,0,true_negative
+50,The home has separate living and dining rooms.,False,,False,,0,0,0,true_negative
+51,Recently renovated home with new flooring.,False,,False,,0,0,0,true_negative
+52,Corner-lot property with a two-car garage.,False,,False,,0,0,0,true_negative
+53,Condominium with community amenities.,False,,False,,0,0,0,true_negative
