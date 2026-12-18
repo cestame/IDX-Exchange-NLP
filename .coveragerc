@@ -1,0 +1,32 @@
+[run]
+source =
+    api
+    demo
+    scripts
+
+omit =
+    demo/app_before_filtering.py
+    demo/app.py.bak
+    scripts/benchmark_search.py
+    scripts/build_search_index.py
+    scripts/clean_dataset.py
+    scripts/compare_search.py
+    scripts/create_*.py
+    scripts/data_loading.py
+    scripts/evaluate_*.py
+    scripts/listing_submission.py
+    scripts/process_listing_signals.py
+    scripts/run_week8.py
+    scripts/taxonomy_builder.py
+    scripts/train_intent_classifier.py
+
+[report]
+show_missing = True
+precision = 1
+fail_under = 70
+
+[html]
+directory = htmlcov
+
+[xml]
+output = reports/coverage.xml

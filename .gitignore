@@ -4,3 +4,8 @@ __pycache__/
 .ipynb_checkpoints/
 data/raw/
 data/processed/listing_sample.csv
+
+.coverage
+*.bak
+demo/app_before_filtering.py
+*:Zone.Identifier
