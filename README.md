@@ -4,6 +4,8 @@ An NLP service for MLS listings. It turns plain-language home searches into filt
 
 Built by Ame Wang during the 12-week IDX Exchange NLP internship. The components run behind a FastAPI service, with a Streamlit app on top.
 
+**[Watch the demo video](https://youtu.be/QGImEeGA7l4)** · [Final report](docs/Ame%20Wang%20IDX%20Exchange%20NLP%20Final%20Report.pdf) · [Slides](docs/Ame%20Wang%20IDX%20Exchange%20NLP%20Slides.pdf)
+
 ## What it does
 
 | Capability | Method | Code |
