@@ -43,6 +43,7 @@ class ComplianceChecker:
                 "category": "familial_status",
                 "name": "adult community",
                 "regex": (
+                    r"(?<!active )(?<!55\+ )(?<!62\+ )(?<!plus )"
                     r"\badult(?:s)?\s+"
                     r"(?:building|community|complex)\b"
                 ),
@@ -430,7 +431,9 @@ class ComplianceChecker:
                 "category": "older_persons_housing",
                 "name": "age-restricted community",
                 "regex": (
-                    r"\b(?:55\+|62\+|senior)\s+"
+                    r"\b(?:(?:(?:55|62)(?:\s*\+|\s+plus)\s+)"
+                    r"(?:active\s+)?(?:adult\s+|senior\s+)?"
+                    r"|active\s+adult\s+|senior\s+)"
                     r"(?:community|housing|living|residence)\b"
                 ),
                 "severity": "info",

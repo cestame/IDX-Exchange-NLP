@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 import time
 from pathlib import Path
@@ -19,6 +20,13 @@ LISTINGS_FILE = (
     / "data"
     / "processed"
     / "listing_sample_cleaned.csv"
+)
+
+SIGNALS_FILE = (
+    ROOT
+    / "data"
+    / "processed"
+    / "listing_signals.jsonl"
 )
 
 DEFAULT_API = "http://127.0.0.1:8000"
@@ -106,6 +114,26 @@ def text_value(value: Any) -> str:
 def load_listings() -> pd.DataFrame:
     """Load the structured Week 1 listing sample."""
     return pd.read_csv(LISTINGS_FILE)
+
+
+@st.cache_data
+def load_signals() -> dict[str, dict[str, Any]]:
+    """Load the Week 6 listing signals by listing ID."""
+    signals = {}
+
+    if not SIGNALS_FILE.exists():
+        return signals
+
+    with open(SIGNALS_FILE, encoding="utf-8") as file:
+        for line in file:
+            if line.strip():
+                record = json.loads(line)
+                listing_id = normalize_listing_id(
+                    record.get("listing_id")
+                )
+                signals[listing_id] = record
+
+    return signals
 
 
 def canonical_listing(record: dict[str, Any]) -> dict[str, Any]:
@@ -455,6 +483,7 @@ def request_summary(
     baths: Any,
     price: Any,
     remarks: str,
+    signals: dict[str, Any] | None = None,
 ) -> str:
     """Request a generated summary from the Week 10 API."""
     listing = {
@@ -473,7 +502,7 @@ def request_summary(
             f"{api_base}/summarize",
             json={
                 "listing": listing,
-                "signals": {},
+                "signals": signals or {},
             },
             timeout=60,
         )
@@ -534,6 +563,7 @@ initialize_state()
 
 listings_df = load_listings()
 listing_lookup = build_listing_lookup(listings_df)
+listing_signals = load_signals()
 
 
 with st.sidebar:
@@ -629,8 +659,7 @@ st.write(
 query = st.text_input(
     "What are you looking for?",
     value=(
-        "3 bedroom home in Irvine "
-        "under 900k with a pool"
+        "3 bedroom home in Irvine"
     ),
 )
 
@@ -820,6 +849,11 @@ if search:
                     baths=listing["baths"],
                     price=listing["price"],
                     remarks=listing["remarks"],
+                    signals=listing_signals.get(
+                        normalize_listing_id(
+                            listing["listing_id"]
+                        )
+                    ),
                 )
 
                 st.write("**Generated summary:**")

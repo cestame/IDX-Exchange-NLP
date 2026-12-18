@@ -126,7 +126,7 @@ class SignalExtractor:
             [
                 "baths",
                 "bathrooms",
-                "L_Keyword3",
+                "LM_Dec_3",
             ],
         )
 

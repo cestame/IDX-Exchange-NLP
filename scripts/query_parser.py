@@ -670,19 +670,19 @@ class QueryParser:
 
         if "bathrooms" in filters:
             conditions.append(
-                "L_Keyword3 = %s"
+                "LM_Dec_3 = %s"
             )
             params.append(filters["bathrooms"])
 
         if "bathrooms_min" in filters:
             conditions.append(
-                "L_Keyword3 >= %s"
+                "LM_Dec_3 >= %s"
             )
             params.append(filters["bathrooms_min"])
 
         if "bathrooms_max" in filters:
             conditions.append(
-                "L_Keyword3 <= %s"
+                "LM_Dec_3 <= %s"
             )
             params.append(filters["bathrooms_max"])
 

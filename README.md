@@ -129,7 +129,7 @@ curl -X POST http://localhost:8000/parse-query \
 | Query parser | 90% exactly right | 90% | 50 queries |
 | Entity extraction | 97.4% F1 (78.4% without amenities) | 85% | 200 listings |
 | Semantic search | 25 of 50 top-5 results relevant | No relevance target | 10 queries |
-| Search latency | 11.1 ms mean | Under 100 ms | 10,000 listings |
+| Search latency | Under 15 ms on average | Under 100 ms | 10,000 listings |
 | Listing signals, structured | 100% | 90% | 1,000 listings |
 | Listing signals, free text | 77.5% | 75% | 50 listings |
 | Intent classifier | 95.2% accuracy | 80% | 42 held-out queries |
@@ -146,7 +146,7 @@ Saved metrics are in `reports/`, and the weekly analysis is in `notebooks/`.
 
 ## Tests
 
-Latest run: 359 tests passing, with 81.54% coverage of the runtime code (goal: 70%).
+Latest run: 368 tests passing, with 82.05% coverage of the core runtime code (goal: 70%). One-time training, evaluation, data preparation and benchmark scripts are excluded.
 
 ```bash
 pip install pytest-cov
@@ -202,9 +202,7 @@ data/         Processed sample, taxonomy, index and schema
 
 - `/search` returns the parsed filters but doesn't apply them. The Streamlit app does, and only to the top 50 candidates.
 - Home type, such as single-story, is parsed but not enforced in the app.
-- Generated SQL uses `L_Keyword3` for bathrooms, while the data uses `LM_Dec_3`.
 - "Mountain view" is also read as the city of Mountain View.
-- Some senior communities that may be legally exempt are blocked instead of sent to review.
 - The API has no authentication, and its cache and rate limit live in one process.
 
 The compliance checker is a screening aid, not legal advice. A qualified person should review flagged listings. See [the Fair Housing guide](docs/fair_housing_compliance.md).
@@ -213,8 +211,7 @@ The compliance checker is a screening aid, not legal advice. A qualified person 
 
 1. Filter before ranking, inside `/search`
 2. Host the API and the app
-3. Fix the bathroom column and the senior housing rule
-4. Build test sets labeled without seeing model output
-5. Combine keyword and semantic ranking
-6. Add authentication, automated checks on every push, and a full Docker Compose setup
-7. Move to an approximate index for millions of listings
+3. Build test sets labeled without seeing model output
+4. Combine keyword and semantic ranking
+5. Add authentication, automated checks on every push, and a full Docker Compose setup
+6. Move to an approximate index for millions of listings
